@@ -228,7 +228,12 @@ with st.sidebar:
 
                         document_paths.append(file_path)
 
-                    st.session_state.pipeline=initialize_prep(document_paths)
+                    try:
+                        api_key = st.secrets.get("GEMINI_API_KEY")
+                    except Exception:
+                        api_key=None
+
+                    st.session_state.pipeline=initialize_prep(document_paths,api_key=api_key)
 
                     st.session_state.loaded_file_names=[file.name for file in uploaded_files]
 

@@ -6,8 +6,9 @@ from src.reranker import load_reranker, rerank_chunks
 from src.generator import generate_answer
 from dotenv import load_dotenv
 from google import genai
+import os
 
-def initialize_prep(document_paths):
+def initialize_prep(document_paths,api_key=None):
     if not document_paths:
         raise ValueError("Please provide at least one document")
     document_paths=list(dict.fromkeys(document_paths))
@@ -28,7 +29,10 @@ def initialize_prep(document_paths):
     reranker=load_reranker()
 
     load_dotenv()
-    client=genai.Client()
+    api_key=api_key or os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise ValueError("GEMINI_API_KEY is not configured.")
+    client=genai.Client(api_key=api_key)
 
     pipeline={"chunks":chunks,"model": model,"index": index,"reranker":reranker,"client":client}
 
