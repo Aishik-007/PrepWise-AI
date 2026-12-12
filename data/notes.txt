@@ -1,0 +1,17 @@
+Object-Oriented Programming (OOP) is a way of writing code that organizes data and actions together into self-contained units called objects, often modeled after things in the real world. Instead of scattering variables and functions everywhere, OOP groups related data (attributes) and behaviors (methods) in one place.
+
+Classes and Objects
+
+Class: A blueprint or template that defines what attributes and methods an item will have (like a blueprint for a car).
+Object: A concrete instance built from a class with its own specific data (like a red car with a current speed).
+
+
+The Four Core Pillars
+
+Encapsulation: Bundles an object's data and methods together while hiding internal details from outside interference, usually exposing safe ways to interact with it.
+Abstraction: Hides complex inner workings and shows only the essential features you need to use (like driving a car without needing to manage engine mechanics).
+Inheritance: Lets a child class reuse attributes and methods from a parent class while adding or customizing its own behavior.
+Polymorphism: Allows different objects to respond to the same method or command in their own distinct ways.
+
+
+OOP makes larger codebases easier to read, reuse, maintain, and scale across popular languages like Python, Java, C++, and C#. The trade-off is extra boilerplate and design overhead for small scripts, and some developers prefer composition or functional patterns depending on the project.
