@@ -260,7 +260,7 @@ st.caption("Your personal AI assistant for learning and interview preparation.")
 if not knowledge_base_ready:
 
     with st.container(border=True):
-        st.markdown("### 👋 Welcome to PrepWise AI!")
+        st.markdown("### 👋 Welcome to PrepWise AI")
 
         st.write("Your personal document-based AI learning assistant.")
 
