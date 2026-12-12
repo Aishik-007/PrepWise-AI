@@ -12,6 +12,13 @@ The project was implemented from scratch without relying on high-level RAG frame
 
 ---
 
+## Live Demo
+
+Try PrepWise AI here:
+
+**[Launch PrepWise AI](https://prepwise-ai-4a7ilrecakpfbwmfnm8m29.streamlit.app/)**
+
+
 ## Table of Contents
 
 - [Overview](#overview)
